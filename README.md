@@ -71,5 +71,5 @@ No Sources were used for doing this project.
 - 2026-11-13/15: Claude, used for making and improving the python program, code checked before every run 
 - 2026-11-15/16: Chatgpt, used for making the app's latest version of CSS and HTML file, checked by running the app in the browser
 - 2026-11-16: Claude, used for making template for documentation file README.md and to correct punctuality, checked by all team members
-- 2026-11-16: ChatGPT, used in Python and HTML integration
+- 2026-11-16: ChatGPT, used in Python and HTML integration, checked by all members of the project by running the files on their own machines
 
