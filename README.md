@@ -10,6 +10,14 @@ Right now it is the example "Things to bring". Replace it with your topic. -->
 
 ## How to run it
 
+### With Docker
+
+    docker run -d --name things -p 8080:8000 <dockerhub-user>/team-NN:v1
+
+Then open http://localhost:8080. Or build it yourself: `docker build -t things:dev .`
+
+### Without Docker
+
 You need Python 3.10 or newer.
 
 ```bash
