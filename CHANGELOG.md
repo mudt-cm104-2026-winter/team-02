@@ -2,7 +2,10 @@
 
 ## Unreleased
 All pull requests:
-- 2026-11-18: Uros, final changes to documentation 
+- 2026-12-08: Donat, updated the documentation #78
+- 2026-12-08: Judy, added a .dockerignore file #77
+- 2026-12-08: Uros, added a Dockerfile #76
+- 2026-11-18: Uros, final changes to documentation #69
 - 2026-11-16: Judy, connected Python to HTML and added categories #68
 - 2026-11-16: Donat, Added AI usage to README.md #67
 - 2026-11-15: Judy, added Resource input form and display table #63
