@@ -2,6 +2,8 @@
 
 ## Unreleased
 All pull requests:
+- 2026-12-08: Donat, updated README and CLOG #80
+- 2026-12-08: Judy, fixed non-root writing permissions #79
 - 2026-12-08: Donat, updated the documentation #78
 - 2026-12-08: Judy, added a .dockerignore file #77
 - 2026-12-08: Uros, added a Dockerfile #76
