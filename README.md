@@ -10,6 +10,13 @@ Right now it is the example "Things to bring". Replace it with your topic. -->
 
 ## How to run it
 
+## With Docker Compose 
+
+    cp .env.example .env
+    docker compose up -d
+
+then open http://localhost:8000
+
 ### With Docker
 
     docker run -d --name things -p 8080:8000 judyahmad/team-02:v1
