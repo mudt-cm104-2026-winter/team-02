@@ -10,6 +10,13 @@ Right now it is the example "Things to bring". Replace it with your topic. -->
 
 ## How to run it
 
+## With Docker Compose 
+
+    cp .env.example .env
+    docker compose up -d
+
+then open http://localhost:8000
+
 ### With Docker
 
     docker run -d --name things -p 8080:8000 judyahmad/team-02:v1
@@ -80,4 +87,6 @@ No Sources were used for doing this project.
 - 2026-11-15/16: Chatgpt, used for making the app's latest version of CSS and HTML file, checked by running the app in the browser
 - 2026-11-16: Claude, used for making template for documentation file README.md and to correct punctuality, checked by all team members
 - 2026-11-16: ChatGPT, used in Python and HTML integration, checked by all members of the project by running the files on their own machines
+- 2026-12-11: ChatGPT, to study the syntax of the compose.ymal file, checked by opening the file  
+- 2026-12-11: Claude, to recieve a further explanation for the context of the operations.md file, checked with teams instruction file by other members of the team
 

@@ -2,6 +2,9 @@
 
 ## Unreleased
 All pull requests:
+- 2026-12-11: judyahmadd, added compose.ymal, .env, .env.example, database, checked by other two teamates on their machine
+- 2026-12-11: urosuros25, added docs/operations,architecture, and readme.md
+- 2026-12-11: dkolacnikov, updated storage.py, requirements.txt, and added check-stage-2.sh
 - 2026-12-08: Donat, updated README and CLOG #80
 - 2026-12-08: Judy, fixed non-root writing permissions #79
 - 2026-12-08: Donat, updated the documentation #78
